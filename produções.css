@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff0f5;  
+}
+
+header{
+    display: flex;
+    height: auto;
+    padding: 10px 20px;
+    height: 80px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#links{
+    display: flex;   
+    gap: 20px;       
+}
+
+#links a{
+    transition: 0.3 ease;
+    color: black;
+    text-decoration: none;
+}
+#links a:hover {
+    color: #c71585;
+}
+
+nav img{
+    width: 90px;
+    height: auto;
+}
+
+.produções {
+    display: block;
+    align-items: center;
+    gap: 30px;
+    margin: 40px;
+    text-align: justify;
+}
+
+
+.picture img{
+  width: 800px;
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  display: block;
+  margin: 0 auto;
+}
+
+.broad img{
+  width: 800px;
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  display: block;
+  margin: 0 auto;
+}
+.musical {
+    display: block;
+    align-items: center;
+    gap: 30px;
+    margin: 40px;
+}
+
+.broadway {
+    display: block;
+    text-align: justify;
+    margin: 0 auto;
+}
+
+.forgood img{
+    display: block;
+    margin: 0 auto;
+    width: 800px;
+    max-width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.textfor{
+    text-align: justify;
+}
+
+@media(max-width: 600px) {
+    .forgood img{
+        width: 95%;       
+        max-width: 350px;  
+    }
+
+    .broad img{
+        width: 95%;
+        max-width: 350px;
+    }
+
+    .picture img{
+        width: 95%;
+        max-width: 350px;
+    }
+}
